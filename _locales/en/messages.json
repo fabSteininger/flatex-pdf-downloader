@@ -1,0 +1,133 @@
+{
+  "extensionName": {
+    "message": "Flatex PDF Clicker"
+  },
+  "extensionDescription": {
+    "message": "Download all PDFs from your Flatex Postfach in one go. Log in, open your Postfach, click Start — done."
+  },
+  "extensionActionTitle": {
+    "message": "Flatex PDF Clicker — download all documents from your Postfach"
+  },
+  "popupTitle": {
+    "message": "Flatex PDF Clicker"
+  },
+  "popupSubtitle": {
+    "message": "All documents from your Postfach as PDFs — in one go."
+  },
+  "popupChecking": {
+    "message": "Checking this page…"
+  },
+  "popupReady": {
+    "message": "Flatex Mailbox page detected ($HOST$) — ready to start.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupWrongPage": {
+    "message": "Open your Flatex Mailbox (Postfach) first, then click the extension again."
+  },
+  "popupStart": {
+    "message": "Download all documents"
+  },
+  "popupStarting": {
+    "message": "Starting…"
+  },
+  "popupExecuteFailed": {
+    "message": "The extension could not run on this page. Please open your Flatex Mailbox (Postfach) tab and try again."
+  },
+  "popupStep1": {
+    "message": "Log in to flatex.at or flatex.de."
+  },
+  "popupStep2": {
+    "message": "Open your Mailbox (Postfach)."
+  },
+  "popupStep3": {
+    "message": "Click “Download all documents” — that’s all. No other settings needed."
+  },
+  "popupFooter": {
+    "message": "Runs only on konto.flatex.at / konto.flatex.de. No data leaves your browser."
+  },
+  "popupLastRun": {
+    "message": "Last run: $COUNT$ documents downloaded.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupLastCancelled": {
+    "message": "Last run was cancelled after $DONE$ of $TOTAL$ documents.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupLastNoDocuments": {
+    "message": "Last run: no documents were found on that page."
+  },
+  "overlayTitle": {
+    "message": "Flatex PDF Clicker"
+  },
+  "overlayInitialising": {
+    "message": "Starting…"
+  },
+  "overlayProcessing": {
+    "message": "Processing $DONE$ of $TOTAL$ documents…",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayFinished": {
+    "message": "Done! All $TOTAL$ documents have been downloaded.",
+    "placeholders": {
+      "total": {
+        "content": "$1"
+      }
+    }
+  },
+  "overlayFinishedWithErrors": {
+    "message": "Done. $DONE$ documents started, $FAILED$ could not be opened.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayCancelledCount": {
+    "message": "Cancelled — $DONE$ of $TOTAL$ documents were started.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayNoDocuments": {
+    "message": "No documents found here. Please open your Mailbox (Postfach) / document archive, then start the extension again."
+  },
+  "overlayHint": {
+    "message": "Keep this tab open. Your PDFs are saved to your Downloads/Flatex folder."
+  },
+  "overlayCancel": {
+    "message": "Cancel"
+  },
+  "overlayClose": {
+    "message": "Close"
+  }
+}

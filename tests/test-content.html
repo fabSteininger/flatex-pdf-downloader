@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>content/popup tests</title></head>
+<body>
+<pre id="results">RESULT RUNNING</pre>
+
+<!-- Document-archive fixture -->
+<div class="DocumentArchiveListEntryWidgetEntryRow">Doc 1</div>
+<div class="DocumentArchiveListEntryWidgetEntryRow">Doc 2</div>
+<div class="DocumentArchiveListEntryWidgetEntryRow">Doc 3</div>
+
+<!-- Popup fixture (same ids as popup.html) -->
+<div id="status"><span id="status-dot"></span><span id="status-text"></span></div>
+<button id="start" type="button" disabled>Start</button>
+<div id="error" hidden></div>
+<div id="last-run" hidden></div>
+
+<script>
+  window.__FLATEX_CLICK_DELAY_MS__ = 5;
+  window.__clicked = 0;
+  window.__sentMessages = [];
+  document.querySelectorAll('.DocumentArchiveListEntryWidgetEntryRow').forEach(function (row) {
+    row.addEventListener('click', function () { window.__clicked += 1; });
+  });
+  window.chrome = {
+    runtime: {
+      id: 'flatex-pdf-clicker@example.com',
+      lastError: null,
+      sendMessage: function (message, cb) {
+        window.__sentMessages.push(message);
+        if (cb) cb({ ok: true });
+      }
+    },
+    i18n: { getMessage: function () { return ''; } }, // exercise English fallbacks
+    tabs: {
+      query: function (opts, cb) {
+        cb([{ id: 5, url: 'https://konto.flatex.de/next-desktop.de/overviewFormAction.do' }]);
+      }
+    },
+    scripting: {
+      executeScript: function (opts, cb) { if (cb) cb([{}]); }
+    },
+    storage: {
+      local: {
+        get: function (key, cb) { cb({}); },
+        set: function (obj, cb) { if (cb) cb(); },
+        remove: function (key, cb) { if (cb) cb(); }
+      }
+    }
+  };
+</script>
+<script src="../shared.js"></script>
+<script src="../content.js"></script>
+<script src="../popup.js"></script>
+<script src="run-content-tests.js"></script>
+</body>
+</html>

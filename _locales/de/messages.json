@@ -1,0 +1,133 @@
+{
+  "extensionName": {
+    "message": "Flatex PDF Clicker"
+  },
+  "extensionDescription": {
+    "message": "Alle PDFs aus Ihrem flatex-Postfach auf einmal herunterladen. Einloggen, Postfach öffnen, Start klicken — fertig."
+  },
+  "extensionActionTitle": {
+    "message": "Flatex PDF Clicker — alle Dokumente aus Ihrem Postfach herunterladen"
+  },
+  "popupTitle": {
+    "message": "Flatex PDF Clicker"
+  },
+  "popupSubtitle": {
+    "message": "Alle Dokumente aus Ihrem Postfach als PDFs — auf einmal."
+  },
+  "popupChecking": {
+    "message": "Diese Seite wird geprüft…"
+  },
+  "popupReady": {
+    "message": "flatex-Postfach-Seite erkannt ($HOST$) — bereit zum Start.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupWrongPage": {
+    "message": "Öffnen Sie zuerst Ihr flatex-Postfach und klicken Sie dann erneut auf die Erweiterung."
+  },
+  "popupStart": {
+    "message": "Alle Dokumente herunterladen"
+  },
+  "popupStarting": {
+    "message": "Wird gestartet…"
+  },
+  "popupExecuteFailed": {
+    "message": "Die Erweiterung konnte auf dieser Seite nicht ausgeführt werden. Bitte öffnen Sie die Registerkarte mit Ihrem flatex-Postfach und versuchen Sie es erneut."
+  },
+  "popupStep1": {
+    "message": "Bei flatex.at oder flatex.de einloggen."
+  },
+  "popupStep2": {
+    "message": "Ihr Postfach öffnen."
+  },
+  "popupStep3": {
+    "message": "„Alle Dokumente herunterladen“ klicken — das ist alles. Keine weiteren Einstellungen nötig."
+  },
+  "popupFooter": {
+    "message": "Läuft nur auf konto.flatex.at / konto.flatex.de. Es verlassen keine Daten Ihren Browser."
+  },
+  "popupLastRun": {
+    "message": "Letzter Lauf: $COUNT$ Dokumente heruntergeladen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupLastCancelled": {
+    "message": "Letzter Lauf wurde nach $DONE$ von $TOTAL$ Dokumenten abgebrochen.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "popupLastNoDocuments": {
+    "message": "Letzter Lauf: Auf dieser Seite wurden keine Dokumente gefunden."
+  },
+  "overlayTitle": {
+    "message": "Flatex PDF Clicker"
+  },
+  "overlayInitialising": {
+    "message": "Wird gestartet…"
+  },
+  "overlayProcessing": {
+    "message": "Dokument $DONE$ von $TOTAL$ wird verarbeitet…",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayFinished": {
+    "message": "Fertig! Alle $TOTAL$ Dokumente wurden heruntergeladen.",
+    "placeholders": {
+      "total": {
+        "content": "$1"
+      }
+    }
+  },
+  "overlayFinishedWithErrors": {
+    "message": "Fertig. $DONE$ Dokumente gestartet, $FAILED$ konnten nicht geöffnet werden.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "failed": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayCancelledCount": {
+    "message": "Abgebrochen — $DONE$ von $TOTAL$ Dokumenten wurden gestartet.",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "overlayNoDocuments": {
+    "message": "Hier wurden keine Dokumente gefunden. Bitte öffnen Sie Ihr Postfach / Dokumentenarchiv und starten Sie die Erweiterung erneut."
+  },
+  "overlayHint": {
+    "message": "Lassen Sie diese Registerkarte geöffnet. Ihre PDFs werden im Ordner Downloads/Flatex gespeichert."
+  },
+  "overlayCancel": {
+    "message": "Abbrechen"
+  },
+  "overlayClose": {
+    "message": "Schließen"
+  }
+}

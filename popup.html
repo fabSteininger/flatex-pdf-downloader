@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>Flatex PDF Clicker</title>
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <img class="icon" src="icons/icon-48.png" srcset="icons/icon-48.png 1x, icons/icon-96.png 2x" width="40" height="40" alt="">
+      <div>
+        <h1 data-i18n="popupTitle">Flatex PDF Clicker</h1>
+        <p data-i18n="popupSubtitle">All documents from your Postfach as PDFs — in one go.</p>
+      </div>
+    </header>
+
+    <div id="status" class="status" role="status" aria-live="polite">
+      <span id="status-dot" class="dot dot-checking" aria-hidden="true"></span>
+      <span id="status-text" data-i18n="popupChecking">Checking this page…</span>
+    </div>
+
+    <button id="start" type="button" class="start" disabled autofocus>
+      <span data-i18n="popupStart">Download all documents</span>
+    </button>
+
+    <div id="error" class="error" role="alert" hidden></div>
+    <div id="last-run" class="last-run" hidden></div>
+
+    <ol class="steps">
+      <li data-i18n="popupStep1">Log in to flatex.at or flatex.de.</li>
+      <li data-i18n="popupStep2">Open your Mailbox (Postfach).</li>
+      <li data-i18n="popupStep3">Click “Download all documents” — that’s all. No other settings needed.</li>
+    </ol>
+
+    <footer class="footer" data-i18n="popupFooter">
+      Runs only on konto.flatex.at / konto.flatex.de. No data leaves your browser.
+    </footer>
+  </main>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

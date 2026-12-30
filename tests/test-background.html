@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>background tests</title></head>
+<body>
+<pre id="results">RESULT RUNNING</pre>
+<script>
+  // Minimal chrome.* stub (callback style). Installed before background.js.
+  (function () {
+    var store = {};
+    var listeners = {};
+    var stub = {
+      id: 'flatex-pdf-clicker@example.com',
+      store: store,
+      listeners: listeners,
+      downloads: [],
+      removedTabs: [],
+      badgeText: null,
+      tabUrls: { 7: 'https://konto.flatex.at/next-desktop.at/overviewFormAction.do' }
+    };
+    window.__stub = stub;
+    window.chrome = {
+      runtime: {
+        id: stub.id,
+        lastError: null,
+        getURL: function (p) { return 'moz-extension://test/' + p; },
+        onMessage: { addListener: function (fn) { listeners.onMessage = fn; } }
+      },
+      storage: {
+        local: {
+          get: function (key, cb) { var out = {}; if (key in store) out[key] = store[key]; cb(out); },
+          set: function (obj, cb) { Object.assign(store, obj); if (cb) cb(); },
+          remove: function (key, cb) { delete store[key]; if (cb) cb(); }
+        }
+      },
+      tabs: {
+        get: function (tabId, cb) { cb({ id: tabId, url: stub.tabUrls[tabId] || '' }); },
+        remove: function (tabId, cb) { stub.removedTabs.push(tabId); if (cb) cb(); },
+        onRemoved: { addListener: function (fn) { listeners.onRemoved = fn; } }
+      },
+      downloads: {
+        download: function (options, cb) { stub.downloads.push(options); cb(42); }
+      },
+      webNavigation: {
+        onCreatedNavigationTarget: { addListener: function (fn) { listeners.onCreatedNavigationTarget = fn; } },
+        onBeforeNavigate: { addListener: function (fn) { listeners.onBeforeNavigate = fn; } }
+      },
+      action: {
+        setBadgeText: function (opts, cb) { stub.badgeText = opts.text; if (cb) cb(); },
+        setBadgeBackgroundColor: function (opts, cb) { if (cb) cb(); }
+      }
+    };
+  })();
+</script>
+<script src="../shared.js"></script>
+<script src="../background.js"></script>
+<script src="run-background-tests.js"></script>
+</body>
+</html>
